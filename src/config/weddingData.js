@@ -187,23 +187,6 @@ export const WEDDING_DATA = {
     ]
   },
 
-  momentsGallery: [
-    {
-      id: 'couple-moments',
-      title: 'शिवम एवं पूर्णिमा — मधुर स्मृतियाँ',
-      subtitle: 'Forever Together • लवेंडर व आइवरी परिधान में युगल झलक',
-      src: `${BASE}images/couple-collage.jpg`,
-      aspect: 'portrait'
-    },
-    {
-      id: 'family-blessing',
-      title: 'समारोह की पावन पारिवारिक छवि',
-      subtitle: 'Family & Elders Blessings • परिवारजनों के साथ शुभ क्षण',
-      src: `${BASE}images/family-stage.jpg`,
-      aspect: 'landscape'
-    }
-  ],
-
   scannedCards: [
     {
       id: 'envelope-front',

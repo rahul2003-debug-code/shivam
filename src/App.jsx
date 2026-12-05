@@ -5,7 +5,6 @@ import FloatingMusicPlayer from './components/FloatingMusicPlayer';
 import RoyalHeader from './components/RoyalHeader';
 import HeroSection from './components/HeroSection';
 import CoupleSection from './components/CoupleSection';
-import MomentsGallery from './components/MomentsGallery';
 import MangalikSchedule from './components/MangalikSchedule';
 import ShayariCard from './components/ShayariCard';
 import VenueLocation from './components/VenueLocation';
@@ -78,9 +77,6 @@ export default function App() {
 
         {/* Couple & Family Heritage Introduction */}
         <CoupleSection />
-
-        {/* Couple & Family Moments Photo Showcase */}
-        <MomentsGallery />
 
         {/* Auspicious Wedding Events Schedule (Haldi/Sangeet, Wedding, Vidaai) */}
         <MangalikSchedule />
